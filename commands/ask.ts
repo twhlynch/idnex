@@ -35,9 +35,9 @@ export const ask: Command = async (json, env) => {
 	await insert_message(env, user_name, message); // can fail
 
 	const models = {
-		'qwen/qwen3.8-27b': 8,
+		// 'qwen/qwen3.8-27b': 8,
 		'openai/gpt-oss-120b': 8,
-		'openai/gpt-oss-20b': 8,
+		// 'openai/gpt-oss-20b': 8,
 	};
 	const model = weighted_random(models);
 
